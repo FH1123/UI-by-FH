@@ -1,0 +1,235 @@
+fileFormatVersion: 2
+guid: 0ecf8b5a72decf44594e07de88784a5d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u514B\u82CF\u9C81buttom 1_14"
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 575
+        width: 259
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6236efe028bdc2642b6cf88030a6b538
+      internalID: 153720949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u514B\u82CF\u9C81buttom 1_17"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 488
+        width: 378
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32cb8fe85844d44882e01be3cb27a32
+      internalID: -1147093694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u514B\u82CF\u9C81buttom 1_44"
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 156
+        width: 67
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 751cb2ee69c5999428773d4c503501e6
+      internalID: -2121844966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: e7ab2c9234d6f41459fb737eae87a9e0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "\u514B\u82CF\u9C81buttom 1_0": -668923711
+      "\u514B\u82CF\u9C81buttom 1_1": 2086063220
+      "\u514B\u82CF\u9C81buttom 1_10": -1693785832
+      "\u514B\u82CF\u9C81buttom 1_11": 1430443701
+      "\u514B\u82CF\u9C81buttom 1_12": -1033723060
+      "\u514B\u82CF\u9C81buttom 1_13": -680953472
+      "\u514B\u82CF\u9C81buttom 1_14": 153720949
+      "\u514B\u82CF\u9C81buttom 1_15": -428114424
+      "\u514B\u82CF\u9C81buttom 1_16": -2115088493
+      "\u514B\u82CF\u9C81buttom 1_17": -1147093694
+      "\u514B\u82CF\u9C81buttom 1_18": 1282949920
+      "\u514B\u82CF\u9C81buttom 1_19": -1052276600
+      "\u514B\u82CF\u9C81buttom 1_2": -1141348160
+      "\u514B\u82CF\u9C81buttom 1_20": -625286957
+      "\u514B\u82CF\u9C81buttom 1_21": -2076453140
+      "\u514B\u82CF\u9C81buttom 1_22": -653043588
+      "\u514B\u82CF\u9C81buttom 1_23": -469086619
+      "\u514B\u82CF\u9C81buttom 1_24": 512944413
+      "\u514B\u82CF\u9C81buttom 1_25": 1199052675
+      "\u514B\u82CF\u9C81buttom 1_26": -767585783
+      "\u514B\u82CF\u9C81buttom 1_27": -308276786
+      "\u514B\u82CF\u9C81buttom 1_28": -296365389
+      "\u514B\u82CF\u9C81buttom 1_29": -1363610902
+      "\u514B\u82CF\u9C81buttom 1_3": -1788236072
+      "\u514B\u82CF\u9C81buttom 1_30": -361195882
+      "\u514B\u82CF\u9C81buttom 1_31": 1932763973
+      "\u514B\u82CF\u9C81buttom 1_32": 962913418
+      "\u514B\u82CF\u9C81buttom 1_33": 2000119408
+      "\u514B\u82CF\u9C81buttom 1_34": 1642466499
+      "\u514B\u82CF\u9C81buttom 1_35": 2125247039
+      "\u514B\u82CF\u9C81buttom 1_36": -259005484
+      "\u514B\u82CF\u9C81buttom 1_37": -2002854721
+      "\u514B\u82CF\u9C81buttom 1_38": -531430018
+      "\u514B\u82CF\u9C81buttom 1_39": -225957922
+      "\u514B\u82CF\u9C81buttom 1_4": 177612313
+      "\u514B\u82CF\u9C81buttom 1_40": -1339624944
+      "\u514B\u82CF\u9C81buttom 1_41": -891712932
+      "\u514B\u82CF\u9C81buttom 1_42": 874124713
+      "\u514B\u82CF\u9C81buttom 1_43": -379807678
+      "\u514B\u82CF\u9C81buttom 1_44": -2121844966
+      "\u514B\u82CF\u9C81buttom 1_5": 1369406053
+      "\u514B\u82CF\u9C81buttom 1_6": -91327008
+      "\u514B\u82CF\u9C81buttom 1_7": 1999963929
+      "\u514B\u82CF\u9C81buttom 1_8": -810390929
+      "\u514B\u82CF\u9C81buttom 1_9": 1948084900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
